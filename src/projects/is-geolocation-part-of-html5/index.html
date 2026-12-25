@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Is Geolocation part of HTML5?</title>
+	<link rel="canonical" href="https://pepelsbey.dev/projects/is-geolocation-part-of-html5/">
+	<link rel="icon" href="/projects/is-geolocation-part-of-html5/favicon.ico" sizes="32x32">
+	<link rel="manifest" href="/projects/is-geolocation-part-of-html5/webmanifest.json">
+	<link rel="preconnect" href="https://maps.googleapis.com" crossorigin>
+	<link rel="preconnect" href="https://maps.gstatic.com" crossorigin>
+	<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<style>
+		body {
+			margin: 0;
+			height: 100vh;
+			background: #a3ccff;
+			overflow: hidden;
+		}
+
+		h1, p {
+			position: absolute;
+			width: 0;
+			height: 0;
+			overflow: hidden;
+		}
+
+		spin-ner {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			overflow: hidden;
+			margin: -50px 0 0 -50px;
+			width: 100px;
+			height: 100px;
+			border-radius: 50%;
+			background: #ffffff;
+			background: linear-gradient(
+				to right,
+				#ffffff 10%,
+				rgb(255 255 255 / 0%) 50%
+			);
+			animation: spinner 1.4s infinite linear;
+			transform: translateZ(0);
+		}
+
+		spin-ner::before {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 50%;
+			height: 50%;
+			background: #ffffff;
+			content: '';
+		}
+
+		spin-ner::after {
+			position: absolute;
+			top: 0;
+			left: 0;
+			bottom: 0;
+			right: 0;
+			margin: auto;
+			width: 75%;
+			height: 75%;
+			border-radius: 50%;
+			background: #a3ccff;
+			content: '';
+		}
+
+		@keyframes spinner {
+			0% { transform: rotate(0deg) }
+			100% { transform: rotate(360deg) }
+		}
+	</style>
+	<noscript>
+		<style>
+			body {
+				background: #a3ccff url('/projects/is-geolocation-part-of-html5/images/answer.svg') 50% 50% no-repeat;
+			}
+		</style>
+	</noscript>
+	<script src="/projects/is-geolocation-part-of-html5/index.js"></script>
+</head>
+<body id="map">
+	<h1>Is Geolocation part of HTML5?</h1>
+	<p>No.</p>
+	<spin-ner></spin-ner>
+	<!--
+		Author: Vadim Makeev, https://pepelsbey.dev
+		Code: https://github.com/pepelsbey/isgeolocationpartofhtml5.com
+	-->
+</body>
+</html>

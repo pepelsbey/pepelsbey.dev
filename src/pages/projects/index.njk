@@ -34,10 +34,11 @@
 
 				<div class="project-section__list">
 					{% for project in section.projects %}
+						{% set external = project.url[0] != '/' %}
 						<article class="project-card">
 							<div class="project-card__box project-card__box--{{ id }}">
 								<h3 class="project-card__title">
-									<a class="project-card__link" href="{{ project.url }}" target="_blank">
+									<a class="project-card__link" href="{{ project.url }}"{% if external %} target="_blank"{% endif %}>
 										{{- project.title | markdownInline | safe -}}
 									</a>
 								</h3>
@@ -48,9 +49,11 @@
 										</span>
 									{% endfor %}
 								</p>
-								<svg width="24" height="24" aria-hidden="true">
-									<use href="/images/icons.svg#external"/>
-								</svg>
+								{% if external %}
+									<svg width="24" height="24" aria-hidden="true">
+										<use href="/images/icons.svg#external"/>
+									</svg>
+								{% endif %}
 							</div>
 							<p class="project-card__desc content content-inline">
 								{{ project.desc | markdownInline | safe }}

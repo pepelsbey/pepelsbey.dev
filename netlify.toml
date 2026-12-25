@@ -18,6 +18,29 @@
   status = 200
 
 [[redirects]]
+  from = "/projects/svg-vs-png/"
+  to = "/projects/svg-vs-png/en/"
+  status = 302
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/projects/svg-vs-png/"
+  to = "/projects/svg-vs-png/de/"
+  status = 302
+  conditions = {Language = ["de"]}
+
+[[redirects]]
+  from = "/projects/svg-vs-png/"
+  to = "/projects/svg-vs-png/ru/"
+  status = 302
+  conditions = {Language = ["ru"]}
+
+[[redirects]]
+  from = "/projects/svg-vs-png/"
+  to = "/projects/svg-vs-png/en/"
+  status = 302
+
+[[redirects]]
   from = "/*"
   to = "/404/index.html"
   status = 404
@@ -49,3 +72,23 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Strict-Transport-Security = "max-age=63072000"
     Cross-Origin-Opener-Policy = "same-origin"
+
+# Google Maps, must come after the general rule
+[[headers]]
+  for = "/projects/is-geolocation-part-of-html5/*"
+  [headers.values]
+    Content-Security-Policy = """
+      default-src 'self';
+      base-uri 'self';
+      connect-src 'self' https://*.googleapis.com https://*.gstatic.com *.google.com data: blob:;
+      font-src 'self' fonts.gstatic.com;
+      form-action 'self';
+      frame-ancestors 'self';
+      frame-src *.google.com;
+      img-src 'self' https://*.googleapis.com https://*.gstatic.com *.google.com *.googleusercontent.com data:;
+      object-src 'none';
+      script-src 'self' 'unsafe-eval' https://*.googleapis.com https://*.gstatic.com *.google.com blob:;
+      style-src 'self' 'unsafe-inline' fonts.googleapis.com;
+      upgrade-insecure-requests;
+      worker-src 'self' blob:;
+      """

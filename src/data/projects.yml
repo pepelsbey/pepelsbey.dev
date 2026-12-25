@@ -28,7 +28,7 @@
 # Websites
 
 - title: Websites
-  desc: Some useful, some just funny and barely justify paying for a domain name.
+  desc: Some useful, some just funny but no longer worth paying for a domain name.
   projects:
 
   - title: Web Standards, daily news
@@ -40,21 +40,21 @@
 
   - title: SVG vs PNG, silly comics
     desc: A single-frame comic that make you think about image formats since 2010.
-    url: https://svgvspng.com/
+    url: /projects/svg-vs-png/
     tags:
     - En
     - SVG
 
   - title: Is Geolocation part of HTML5? Perhaps…
     desc: A question that didn’t age well, but back in 2010 I had to give it a definitive answer.
-    url: https://isgeolocationpartofhtml5.com/
+    url: /projects/is-geolocation-part-of-html5/
     tags:
     - En
     - JS
 
   - title: '`<blink>` is back! But no one’s waiting'
     desc: In case you ever need to make your `<blink>` element work like it used to.
-    url: https://blink-is-back.com/
+    url: /projects/blink-is-back/
     tags:
     - En
     - HTML

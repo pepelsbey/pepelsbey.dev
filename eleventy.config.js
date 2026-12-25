@@ -301,6 +301,7 @@ export default (config) => {
 		'src/images',
 		'src/robots.txt',
 		'src/articles/**/*.!(md|yml)',
+		'src/projects',
 		'src/talks',
 	].forEach((path) => config.addPassthroughCopy(path));
 
