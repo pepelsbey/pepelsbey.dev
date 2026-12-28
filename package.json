@@ -21,9 +21,9 @@
 		"focus-trap": "^8.2.6"
 	},
 	"devDependencies": {
-		"@11ty/eleventy": "^3.1.8",
+		"@11ty/eleventy": "^3.2.0",
 		"@11ty/eleventy-img": "^7.1.1",
-		"@11ty/eleventy-plugin-rss": "^3.1.0",
+		"@11ty/eleventy-plugin-rss": "^4.0.1",
 		"@eslint/js": "^10.0.1",
 		"@minify-html/node": "^0.18.1",
 		"@netlify/blobs": "^11.1.15",
@@ -40,7 +40,7 @@
 		"microlighter": "^2.2.0",
 		"pretty-data": "^0.40.0",
 		"remove-markdown": "^0.8.4",
-		"stylelint": "^18.2.0",
+		"stylelint": "^18.3.0",
 		"stylelint-config-pepelsbey": "^1.8.0",
 		"stylelint-order": "^9.0.0"
 	},
